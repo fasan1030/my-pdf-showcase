@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>公司文档中心</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .pdf-list {
+            list-style: none;
+            padding: 0;
+        }
+        .pdf-item {
+            margin: 15px 0;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            background-color: #ecf0f1;
+            border-radius: 4px;
+        }
+        .pdf-link {
+            text-decoration: none;
+            color: #2980b9;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .pdf-link:hover {
+            color: #3498db;
+            text-decoration: underline;
+        }
+        .pdf-desc {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📄 公司文档中心</h1>
+        <p>欢迎查阅我们的产品文档。点击下方链接即可在浏览器中查看或下载PDF文件。</p>
+
+        <ul class="pdf-list">
+            <!-- 这里是文档列表，您可以按此格式添加更多 -->
+            <li class="pdf-item">
+                <a href="TMN124X-41-5N-097.pdf" class="pdf-link" target="_blank">产品手册 v2.0</a>
+                <p class="pdf-desc">本文档详细介绍了产品的功能、使用方法和注意事项。</p>
+            </li>
+            <!-- 您可以复制上面的 <li>...</li> 块来添加更多文档 -->
+            <!-- <li class="pdf-item">
+                <a href="another-document.pdf" class="pdf-link" target="_blank">另一个文档</a>
+                <p class="pdf-desc">这里是另一个文档的描述。</p>
+            </li> -->
+        </ul>
+
+        <p><small>如果文件无法打开，请确保您的浏览器支持PDF预览。</small></p>
+    </div>
+</body>
+</html>
